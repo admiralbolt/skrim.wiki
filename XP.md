@@ -29,6 +29,7 @@ That's a lot of xp!  The xp to next level increase linearly while the xp receive
 * Each combat level grants a 1.5% xp boost.
 * Each total skill level grants a 0.2% xp boost.
 
+Botany, Digging, Mining, and Wooductting all involve gathering resources.  To avoid being able to break and replace the same item repeatedly, there are some checks in place to ensure that a block broken was not player placed.  However, blocks falling, explosions, and pistons interfere with the positions and can lead to incorrectly identifying player placed blocks.
 The rest of this section will detail how much xp is given for each skill action, and why that choice was made.  The short list will be given up front in case you don't care about design philosophy.
 
 ## Blacksmithing
@@ -43,6 +44,7 @@ The rest of this section will detail how much xp is given for each skill action,
   * Hardened Clay -> 2400
   * Iron Ingots -> 500
   * Gold Ingots -> 1000
+* Additional ingots DO provide xp.
 
 Experience can be obtained in two ways, either repairing equipment or smelting ingots.  Repairing grants xp based on the total durability replenished to an item.  Since it costs levels to do so, it grants a significant xp boost.  First some numbers on durability in the following form {helmet, chestplate, leggings, boots, tool}
 
@@ -54,7 +56,7 @@ Experience can be obtained in two ways, either repairing equipment or smelting i
 
 There are other items that can be repaired but this covers most of the important use cases.  Most of the time you won't be repairing diamond tools that have massive durability, but the xp reward should still be noticeable.  Repair xp is based on the amount that you repair, meaning using an item a single time then repairing it will give you less xp than repairing an almost broken item.
 
-Smelting costs coal, time, and the actual item you want to smelt.  Stone & Glass are worth the least because they are the most common.  Cracked stone brick is worth slightly more than stone if you take the time to craft it.  Nether bricks are worth slightly more because they come from the nether even though they are common.  The rarer smelting blocks are incentivized to compete with smelting massive amounts of stone/glass.  Clay is ridiculously rare except in swamp biomes, which are ridiculously rare, therefore it's worth a shit ton.  As far as underground generation goes clay is rarer than gold is in fact, BUT it has a guaranteed vein per chunk in swamps which is a lot.  Iron is pretty common, but should be worth significantly more than the easily accessible smelting blocks.  Hardened clay is made from smelting clay blocks which are made up of 4 clay so they're worth 4 times as much, easy.  Iron & Gold are worth a fair amount since they're hard to come by.
+Smelting costs coal, time, and the actual item you want to smelt.  Stone & Glass are worth the least because they are the most common.  Cracked stone brick is worth slightly more than stone if you take the time to craft it.  Nether bricks are worth slightly more because they come from the nether even though they are common.  The rarer smelting blocks are incentivized to compete with smelting massive amounts of stone/glass.  Clay is ridiculously rare except in swamp biomes, which are ridiculously rare, therefore it's worth a shit ton.  As far as underground generation goes clay is rarer than gold is in fact, BUT it has a guaranteed vein per chunk in swamps which is a lot.  Iron is pretty common, but should be worth significantly more than the easily accessible smelting blocks.  Hardened clay is made from smelting clay blocks which are made up of 4 clay so they're worth 4 times as much, easy.  Iron & Gold are worth a fair amount since they're hard to come by. 
 
 ## Botany
 
@@ -63,6 +65,7 @@ Smelting costs coal, time, and the actual item you want to smelt.  Stone & Glass
 * Blue Orchid, Allium -> 200
 * Syringa (Lilac), Paeonia (Peony), Rose Bush -> 500
 * Sun Flower -> 1000
+* Triggering fortune provides 200xp
 
 The chart [Minecraft Wiki Flowers](http://minecraft.gamepedia.com/Flower) page contains a chart with the biome spawns and regeneration of flowers.  This chart was the primary determining factor in ranking flower xps.  The biggest jump happens between Allium & Syringa because Syringa, Paeonia, Rose bushes, and Sun Flowers don't regenerate unlike the rest of the flowers.  Additionally, these only spawn in specific biomes.  The classes are broken down as follows:
 
@@ -72,6 +75,21 @@ The chart [Minecraft Wiki Flowers](http://minecraft.gamepedia.com/Flower) page c
 * Spawn in 2 biomes: Syringa, Rose Bush, Paeonia
 * Spawn in 1 biome: Sun Flowers
 
+## Cooking
+
+* Bread -> 30
+* Cookie -> 5
+* Baked Potato -> 50
+* Beetroot Soup, Mushroom Stew -> 100
+* Beef, Pork, Chicken, Mutton -> 125
+* Fish -> 150
+* Pumpkin Pie -> 175
+* Salmon -> 200
+* Rabbit -> 250
+* Rabbit stew -> 300 (A grand total of 600 if you cooked the potato and rabbit too!)
+* Cake -> Currently not implemented. :(
+
+In general, foods that you have to cook are worth more than foods you can craft.  There is no extra barrier for items like bread and cookies.  However, items like pumpkin pie, rabbit stew, and cake require many items to craft.  Bread is easy and is worth the minimum xp.  Cookies come in batches of 8, so they are worth slightly more than bread.  Potatoes require cooking but are plentiful.  Beef, Pork, Chicken, and Mutton all come from common animals.  Although they can be bread, it still takes time and effort to get the meat and to cook it.  Fish/Salmon require a constant time to obtain and salmon is somewhat rarer than fish.  Eggs are probably the hardest ingredient to get in pumpkin pie, I suppose pumpkins are somewhat rare as well and only drop in quantities of 1.  Rabbits are slippery motherfuckers.  Rabbit stew requires 2 ingredients that need to be cooked as well as two additional veggies.
 
 
 
