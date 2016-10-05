@@ -1,0 +1,66 @@
+# General
+The total required xp for any level is: 10000 * GaussianSum(targetLevel - 1).  The xp required to get to next level is: 10000 * currentLevel.  If you're level 1 it takes 10000 xp to level up, if you're level 2 it takes 20000... Total xp is easier to look at as a chart:
+
+Target Level|Total Xp
+------------|--------
+5|100,000
+10|450,000
+15|1,050,000
+20|1,900,000
+25|3,000,000
+30|4,350,000
+35|5,950,000
+40|7,800,000
+45|9,900,000
+50|12,250,000
+55|14,850,000
+60|17,700,000
+65|20,800,000
+70|24,150,000
+75|27,750,000
+80|31,600,000
+85|35,700,000
+90|40,050,000
+95|44,650,000
+100|49,500,000
+
+That's a lot of xp!  The xp to next level increase linearly while the xp received is constant.  Without any additional effort higher levels start requiring an enormous amount of time to achieve.  I don't want to force players to grind for xp though, so most skills have built in ways to increase the amount of xp you get as you level up (albeit minor).  Additionally xp bonuses help increase the amount of xp you receive as well:
+
+* Each combat level grants a 1.5% xp boost.
+* Each total skill level grants a 0.2% xp boost.
+
+The rest of this section will detail how much xp is given for each skill action, and why that choice was made.  The short list will be given up front in case you don't care about design philosophy.
+
+## Blacksmithing
+
+* Repairing -> 10 * repair amount
+* Smelting:
+  * Stone -> 20
+  * Glass -> 20
+  * Cracked Stone Brick -> 30
+  * Nether Brick -> 30
+  * Brick (from clay) -> 600
+  * Hardened Clay -> 2400
+  * Iron Ingots -> 500
+  * Gold Ingots -> 1000
+
+Experience can be obtained in two ways, either repairing equipment or smelting ingots.  Repairing grants xp based on the total durability replenished to an item.  Since it costs levels to do so, it grants a significant xp boost.  First some numbers on durability in the following form {helmet, chestplate, leggings, boots, tool}
+
+* Leather {56, 81, 76, 66, 0}
+* Stone {0, 0, 0, 0, 132}
+* Chainmail/Iron {166, 246, 226, 196, 251}
+* Gold {78, 113, 106, 92, 33}
+* Diamond {364, 529, 496, 430, 1562}
+
+There are other items that can be repaired but this covers most of the important use cases.  Most of the time you won't be repairing diamond tools that have massive durability, but the xp reward should still be noticeable.  Repair xp is based on the amount that you repair, meaning using an item a single time then repairing it will give you less xp than repairing an almost broken item.
+
+Smelting costs coal, time, and the actual item you want to smelt.  Stone & Glass are worth the least because they are the most common.  Cracked stone brick is worth slightly more than stone if you take the time to craft it.  Nether bricks are worth slightly more because they come from the nether even though they are common.  The rarer smelting blocks are incentivized to compete with smelting massive amounts of stone/glass.  Clay is ridiculously rare except in swamp biomes, which are ridiculously rare, therefore it's worth a shit ton.  As far as underground generation goes clay is rarer than gold is in fact, BUT it has a guaranteed vein per chunk in swamps which is a lot.  Iron is pretty common, but should be worth significantly more than the easily accessible smelting blocks.  Hardened clay is made from smelting clay blocks which are made up of 4 clay so they're worth 4 times as much, easy.  Iron & Gold are worth a fair amount since they're hard to come by.
+
+
+
+
+
+
+
+
+
