@@ -35,10 +35,10 @@ The rest of this section will detail how much xp is given for each skill action,
 
 * Repairing -> 10 * repair amount
 * Smelting:
-  * Stone -> 20
-  * Glass -> 20
-  * Cracked Stone Brick -> 30
-  * Nether Brick -> 30
+  * Stone -> 30
+  * Glass -> 30
+  * Cracked Stone Brick -> 40
+  * Nether Brick -> 40
   * Brick (from clay) -> 600
   * Hardened Clay -> 2400
   * Iron Ingots -> 500
@@ -56,6 +56,21 @@ There are other items that can be repaired but this covers most of the important
 
 Smelting costs coal, time, and the actual item you want to smelt.  Stone & Glass are worth the least because they are the most common.  Cracked stone brick is worth slightly more than stone if you take the time to craft it.  Nether bricks are worth slightly more because they come from the nether even though they are common.  The rarer smelting blocks are incentivized to compete with smelting massive amounts of stone/glass.  Clay is ridiculously rare except in swamp biomes, which are ridiculously rare, therefore it's worth a shit ton.  As far as underground generation goes clay is rarer than gold is in fact, BUT it has a guaranteed vein per chunk in swamps which is a lot.  Iron is pretty common, but should be worth significantly more than the easily accessible smelting blocks.  Hardened clay is made from smelting clay blocks which are made up of 4 clay so they're worth 4 times as much, easy.  Iron & Gold are worth a fair amount since they're hard to come by.
 
+## Botany
+
+* Poppy, Dandelion -> 50
+* Houstonia (Azure Bluet), Oxeye Daisy, Tulips -> 100
+* Blue Orchid, Allium -> 200
+* Syringa (Lilac), Paeonia (Peony), Rose Bush -> 500
+* Sun Flower -> 1000
+
+The chart [Minecraft Wiki Flowers](http://minecraft.gamepedia.com/Flower) page contains a chart with the biome spawns and regeneration of flowers.  This chart was the primary determining factor in ranking flower xps.  The biggest jump happens between Allium & Syringa because Syringa, Paeonia, Rose bushes, and Sun Flowers don't regenerate unlike the rest of the flowers.  Additionally, these only spawn in specific biomes.  The classes are broken down as follows:
+
+* Spawn & Regnerate in 5+ biomes: Poppy, Dandelion
+* Spawn & Regnerate in 3 biomes: Houstonia, Oxeye Daisy, Tulips
+* Spawn & Regenerate in 1 biome: Blue Orchid, Allium
+* Spawn in 2 biomes: Syringa, Rose Bush, Paeonia
+* Spawn in 1 biome: Sun Flowers
 
 
 
