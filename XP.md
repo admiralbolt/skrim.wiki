@@ -38,7 +38,7 @@ The rest of this section will detail how much xp is given for each skill action,
 * Smelting:
   * Stone -> 30
   * Glass -> 30
-  * Cracked Stone Brick -> 40
+  * Cracked Stone Brick -> 30
   * Nether Brick -> 40
   * Brick (from clay) -> 600
   * Hardened Clay -> 2400
@@ -80,7 +80,7 @@ The chart [Minecraft Wiki Flowers](http://minecraft.gamepedia.com/Flower) page c
 * Bread -> 30
 * Cookie -> 5
 * Baked Potato -> 50
-* Beetroot Soup, Mushroom Stew -> 100
+* Beetroot Soup, Mushroom Stew -> 80
 * Beef, Pork, Chicken, Mutton -> 125
 * Fish -> 150
 * Pumpkin Pie -> 175
