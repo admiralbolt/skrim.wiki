@@ -119,6 +119,50 @@ Gunpowder is hard to come by.  Standardizing TNT xp also allows you to blow up w
 
 I'm starting to get lazy with the explanations.
 
+## Farming
+* Wheat -> 30
+* Beetroot -> 50
+* Cocoa -> 100
+* Carrot, Potato -> 250
+* Pumpkins, Melon -> 400
+* Hoe -> 10
+* Triggering fortune -> 200xp
+
+## Fishing
+* Catching a Fish -> 750xp
+* Fortune -> 200xp
+
+## Melee
+* Dealing damage -> 30 * damage dealt
+* Critically striking -> 200xp
+
+## Mining
+* Stone -> 30
+* Netherrack -> 40
+* Granite, Andesite, Diorite -> 50
+* Coal -> 100
+* Iron -> 200
+* Quartz -> 220
+* Red Stone -> 400
+* Obsidian -> 500
+* Gold -> 700
+* Lapis -> 950
+* Diamond -> 1000
+* Emerald -> 1500
+* Triggering Fortune -> 200xp
+
+## Ranged
+* Dealing damage -> 30 * damage dealt
+* Headshots -> 50 xp
+* Sneak attacks -> 50xp
+
+## Woodcutting
+* Oak -> 100
+* Spruce -> 200
+* Birch -> 300
+* Jungle -> 400
+* Acacia -> 400
+* Dark Oak -> 400
 
 
 
