@@ -36,9 +36,7 @@ The rest of this section will detail how much xp is given for each skill action,
 
 * Repairing -> 10 * repair amount
 * Smelting:
-  * Stone -> 30
-  * Glass -> 30
-  * Cracked Stone Brick -> 30
+  * Stone, Glass, Cracked Stone Brick -> 30
   * Nether Brick -> 40
   * Brick (from clay) -> 600
   * Hardened Clay -> 2400
@@ -91,6 +89,35 @@ The chart [Minecraft Wiki Flowers](http://minecraft.gamepedia.com/Flower) page c
 
 In general, foods that you have to cook are worth more than foods you can craft.  There is no extra barrier for items like bread and cookies.  However, items like pumpkin pie, rabbit stew, and cake require many items to craft.  Bread is easy and is worth the minimum xp.  Cookies come in batches of 8, so they are worth slightly more than bread.  Potatoes require cooking but are plentiful.  Beef, Pork, Chicken, and Mutton all come from common animals.  Although they can be bread, it still takes time and effort to get the meat and to cook it.  Fish/Salmon require a constant time to obtain and salmon is somewhat rarer than fish.  Eggs are probably the hardest ingredient to get in pumpkin pie, I suppose pumpkins are somewhat rare as well and only drop in quantities of 1.  Rabbits are slippery motherfuckers.  Rabbit stew requires 2 ingredients that need to be cooked as well as two additional veggies.
 
+## Defense
+
+* Mob/Player Damage -> 40 * damage dealt before armor.
+* Shield Blocking -> 
+  * Arrow (first time) -> 250
+  * Arrow (subsequent) -> 25
+  * Other damage (first time) -> 60 * damage prevented
+
+From a design perspective, defense is a shitty skill, because there is no active way to actually get xp.  Until I figured how to check if your blocking with a shield.  :)  All is good.
+
+## Demolition
+
+* Blowing up TNT -> 2500
+* Killing a creeper -> 100
+* Crafting Dynamite -> 100
+
+Gunpowder is hard to come by.  Standardizing TNT xp also allows you to blow up whatever you like without worrying about optimizing your xp intake.
+
+## Digging
+* Dirt, Sand, Snow -> 30
+* Grass -> 40
+* Gravel -> 100
+* Soul Sand -> 150
+* Podzol -> 200
+* Red Sand -> 300
+* Mycellium -> 400
+* Triggering fortune -> 200xp
+
+I'm starting to get lazy with the explanations.
 
 
 
