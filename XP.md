@@ -36,12 +36,12 @@ The rest of this section will detail how much xp is given for each skill action,
 
 * Repairing -> 10 * repair amount
 * Smelting:
-  * Stone, Glass, Cracked Stone Brick -> 30
-  * Nether Brick -> 40
-  * Brick (from clay) -> 600
-  * Hardened Clay -> 2400
-  * Iron Ingots -> 500
-  * Gold Ingots -> 1000
+  * Stone, Glass, Cracked Stone Brick -> 50
+  * Nether Brick -> 60
+  * Brick (from clay) -> 200
+  * Hardened Clay -> 800
+  * Iron Ingots -> 1200
+  * Gold Ingots -> 3500
 * Additional ingots DO provide xp.
 
 Experience can be obtained in two ways, either repairing equipment or smelting ingots.  Repairing grants xp based on the total durability replenished to an item.  Since it costs levels to do so, it grants a significant xp boost.  First some numbers on durability in the following form {helmet, chestplate, leggings, boots, tool}
@@ -58,11 +58,11 @@ Smelting costs coal, time, and the actual item you want to smelt.  Stone & Glass
 
 ## Botany
 
-* Poppy, Dandelion -> 50
-* Houstonia (Azure Bluet), Oxeye Daisy, Tulips -> 100
-* Blue Orchid, Allium -> 200
-* Syringa (Lilac), Paeonia (Peony), Rose Bush -> 500
-* Sun Flower -> 1000
+* Poppy, Dandelion -> 100
+* Houstonia (Azure Bluet), Oxeye Daisy, Tulips -> 200
+* Blue Orchid, Allium -> 400
+* Syringa (Lilac), Paeonia (Peony), Rose Bush -> 1000
+* Sun Flower -> 2000
 * Triggering fortune provides 200xp
 
 The chart [Minecraft Wiki Flowers](http://minecraft.gamepedia.com/Flower) page contains a chart with the biome spawns and regeneration of flowers.  This chart was the primary determining factor in ranking flower xps.  The biggest jump happens between Allium & Syringa because Syringa, Paeonia, Rose bushes, and Sun Flowers don't regenerate unlike the rest of the flowers.  Additionally, these only spawn in specific biomes.  The classes are broken down as follows:
@@ -75,54 +75,56 @@ The chart [Minecraft Wiki Flowers](http://minecraft.gamepedia.com/Flower) page c
 
 ## Cooking
 
-* Bread -> 30
-* Cookie -> 5
-* Baked Potato -> 50
-* Beetroot Soup, Mushroom Stew -> 80
-* Beef, Pork, Chicken, Mutton -> 125
-* Fish -> 150
-* Pumpkin Pie -> 175
-* Salmon -> 200
-* Rabbit -> 250
-* Rabbit stew -> 300 (A grand total of 600 if you cooked the potato and rabbit too!)
+* Bread -> 50
+* Cookie -> 10
+* Baked Potato -> 100
+* Beetroot Soup, Mushroom Stew -> 150
+* Beef, Pork, Chicken, Mutton -> 250
+* Fish -> 300
+* Pumpkin Pie -> 350
+* Salmon -> 400
+* Rabbit -> 500
+* Rabbit stew -> 600 (A grand total of 600 if you cooked the potato and rabbit too!)
 * Cake -> Currently not implemented. :(
 
 In general, foods that you have to cook are worth more than foods you can craft.  There is no extra barrier for items like bread and cookies.  However, items like pumpkin pie, rabbit stew, and cake require many items to craft.  Bread is easy and is worth the minimum xp.  Cookies come in batches of 8, so they are worth slightly more than bread.  Potatoes require cooking but are plentiful.  Beef, Pork, Chicken, and Mutton all come from common animals.  Although they can be bread, it still takes time and effort to get the meat and to cook it.  Fish/Salmon require a constant time to obtain and salmon is somewhat rarer than fish.  Eggs are probably the hardest ingredient to get in pumpkin pie, I suppose pumpkins are somewhat rare as well and only drop in quantities of 1.  Rabbits are slippery motherfuckers.  Rabbit stew requires 2 ingredients that need to be cooked as well as two additional veggies.
 
 ## Defense
 
-* Mob/Player Damage -> 40 * damage dealt before armor.
+* Mob/Player Damage -> 20 * damage dealt before armor.
 * Shield Blocking -> 
   * Arrow (first time) -> 250
   * Arrow (subsequent) -> 25
-  * Other damage (first time) -> 60 * damage prevented
+  * Other damage (first time) -> 80 * damage prevented
 
 From a design perspective, defense is a shitty skill, because there is no active way to actually get xp.  Until I figured how to check if your blocking with a shield.  :)  All is good.
 
 ## Demolition
 
-* Blowing up TNT -> 2500
+* Blowing up TNT -> 5000
 * Killing a creeper -> 100
 * Crafting Dynamite -> 100
+* Crafting BioBomb -> 250
+* Crafting Napalm -> 500
 
 Gunpowder is hard to come by.  Standardizing TNT xp also allows you to blow up whatever you like without worrying about optimizing your xp intake.
 
 ## Digging
-* Dirt, Sand, Snow -> 30
-* Grass -> 40
-* Gravel -> 100
-* Soul Sand -> 150
-* Podzol -> 200
-* Red Sand -> 300
-* Mycellium -> 400
+* Dirt, Sand, Snow -> 50
+* Grass -> 60
+* Gravel -> 125
+* Soul Sand -> 200
+* Podzol -> 250
+* Red Sand -> 375
+* Mycellium -> 500
 * Triggering fortune -> 200xp
 
 I'm starting to get lazy with the explanations.
 
 ## Farming
-* Wheat -> 30
-* Beetroot -> 50
-* Cocoa -> 100
+* Wheat -> 100
+* Beetroot -> 125
+* Cocoa -> 150
 * Carrot, Potato -> 250
 * Pumpkins, Melon -> 400
 * Hoe -> 10
@@ -137,18 +139,18 @@ I'm starting to get lazy with the explanations.
 * Critically striking -> 200xp
 
 ## Mining
-* Stone -> 30
-* Netherrack -> 40
-* Granite, Andesite, Diorite -> 50
-* Coal -> 100
-* Iron -> 200
-* Quartz -> 220
-* Red Stone -> 400
-* Obsidian -> 500
-* Gold -> 700
-* Lapis -> 950
-* Diamond -> 1000
-* Emerald -> 1500
+* Stone -> 50
+* Netherrack -> 60
+* Granite, Andesite, Diorite -> 80
+* Coal -> 125
+* Iron -> 250
+* Quartz -> 300
+* Red Stone -> 500
+* Obsidian -> 600
+* Gold -> 1000
+* Lapis -> 1500
+* Diamond -> 2000
+* Emerald -> 3500
 * Triggering Fortune -> 200xp
 
 ## Ranged
@@ -160,9 +162,9 @@ I'm starting to get lazy with the explanations.
 * Oak -> 100
 * Spruce -> 200
 * Birch -> 300
-* Jungle -> 400
-* Acacia -> 400
-* Dark Oak -> 400
+* Jungle -> 350
+* Acacia -> 350
+* Dark Oak -> 350
 
 
 
