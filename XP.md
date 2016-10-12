@@ -38,8 +38,8 @@ The rest of this section will detail how much xp is given for each skill action,
 * Smelting:
   * Stone, Glass, Cracked Stone Brick -> 50
   * Nether Brick -> 60
-  * Brick (from clay) -> 200
-  * Hardened Clay -> 800
+  * Brick (from clay) -> 150
+  * Hardened Clay -> 600
   * Iron Ingots -> 1200
   * Gold Ingots -> 3500
 * Additional ingots DO provide xp.
