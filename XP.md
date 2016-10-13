@@ -131,7 +131,7 @@ I'm starting to get lazy with the explanations.
 * Triggering fortune -> 200xp
 
 ## Fishing
-* Catching a Fish -> 750xp
+* Catching a Fish -> 1000xp
 * Fortune -> 200xp
 
 ## Melee
