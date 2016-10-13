@@ -161,10 +161,10 @@ I'm starting to get lazy with the explanations.
 ## Woodcutting
 * Oak -> 100
 * Spruce -> 200
-* Birch -> 300
-* Jungle -> 350
-* Acacia -> 350
-* Dark Oak -> 350
+* Birch -> 250
+* Jungle -> 300
+* Acacia -> 300
+* Dark Oak -> 300
 
 
 
